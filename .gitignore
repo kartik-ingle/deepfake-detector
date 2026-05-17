@@ -1,0 +1,46 @@
+# Python
+
+venv/
+.venv/
+**pycache**/
+*.pyc
+
+# Dataset
+
+dataset/
+cropped_dataset/
+
+# Model Files
+
+*.h5
+*.keras
+
+# Uploads & Heatmaps
+
+backend/uploads/
+backend/heatmaps/
+
+# Flask
+
+instance/
+.env
+
+# Node Modules
+
+frontend/node_modules/
+
+# Vite
+
+frontend/dist/
+
+# Mac
+
+.DS_Store
+
+# VSCode
+
+.vscode/
+
+# Logs
+
+*.log
